@@ -1,8 +1,3 @@
-# Welcome to violetCMS
-VioletCMS aims to be a simple easy-to-use content management system for the less tech-savvy user. It’s free, open-source and doesn’t require a database to run. And it’s violet ;)
-
-![](images/dashboard.jpg)
-
 ## Find out all about violetCMS
 Learn about violetCMS by checking out the [[documentation|Documentation]].
 
