@@ -16,3 +16,12 @@
 
 ### API
 * [[Basics|API-Basics]]
+* [[Dashboard|API-Dashboard]]
+* [[Sitemap|API-Sitemap]]
+* [[Page|API-Page]]
+* [[Media|API-Media]]
+* [[Plugins|API-Plugins]]
+* [[Users|API-Users]]
+* [[Backups|API-Backups]]
+* [[Config|API-Configuration]]
+* [[Uploads|API-Uploads]]
