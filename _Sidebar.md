@@ -15,4 +15,4 @@
 * [[Plugin Guide|Plugin-Guide]]  
 
 ### API
-* [[Basics|Basics]]
+* [[Basics|API-Basics]]
