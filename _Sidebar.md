@@ -1,16 +1,18 @@
-Docs
-* [Install](Install.md)
-* [First steps](First-steps.md)
-* [Configuration](Configuration.md)
-* [Manage pages](Sitemap.md)
-* [Editor](Editor.md)
-* [Media](Media.md)
-* [Plugins](Plugins.md)
-* [Manage users](Users.md)
-* [Backups](Backups.md)
-* [Dashboard](Dashboard.md)
+#### Docs
+* [[Install|Install]]
+* [[First steps|First-steps]]
+* [[Configuration|Configuration]]
+* [[Manage pages|Sitemap]]
+* [[Editor|Editor]]
+* [[Media|Media]]
+* [[Plugins|Plugins]]
+* [[Manage users|Users]]
+* [[Backups|Backups]]
+* [[Dashboard|Dashboard]]
 
-[Theme Guide](Theme-Guide.md)  
-[Plugin Guide](Plugin-Guide.md)  
+#### [[Theme Guide|Theme-Guide]]  
+#### [[Plugin Guide|Plugin-Guide]]  
 
-[API](API/Basics.md)
+
+#### API
+* [[Basics|Basics]]

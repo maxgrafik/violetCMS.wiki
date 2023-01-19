@@ -10,4 +10,4 @@ Set your email and password and click **Save Changes**. You then need to login a
 
 ![](images/first-steps-2.jpg)
 
-[[Configuration|Now it’s time to make it your own]]
+[[Now it’s time to make it your own|Configuration]]
