@@ -4,7 +4,7 @@ VioletCMS aims to be a simple easy-to-use content management system for the less
 ![Dashboard](images/dashboard.jpg)
 
 ## Find out all about violetCMS
-Learn about violetCMS by checking out the [[Documentation.md|documentation]].
+Learn about violetCMS by checking out the [[Documentation|documentation]].
 
 ## API
 For a more in-depth view see the API section.
