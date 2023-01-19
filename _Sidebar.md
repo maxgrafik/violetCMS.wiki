@@ -1,4 +1,4 @@
-#### Docs
+### Docs
 * [[Install|Install]]
 * [[First steps|First-steps]]
 * [[Configuration|Configuration]]
@@ -10,9 +10,9 @@
 * [[Backups|Backups]]
 * [[Dashboard|Dashboard]]
 
-#### [[Theme Guide|Theme-Guide]]  
-#### [[Plugin Guide|Plugin-Guide]]  
+### Guides
+* [[Theme Guide|Theme-Guide]]  
+* [[Plugin Guide|Plugin-Guide]]  
 
-
-#### API
+### API
 * [[Basics|Basics]]
