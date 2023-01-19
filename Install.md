@@ -12,4 +12,4 @@ Upload all files from the violetCMS folder to the root directory of your web ser
 
 Now open your web browser and navigate to your website. If everything went fine you should see the violetCMS website.
 
-[>>> What you should do next](First-steps.md)
+[[First-steps|What you should do next]]
