@@ -2,40 +2,40 @@
 
 ### Install
 Learn about what is required to run violetCMS.  
-[[Install|Read more …]]
+[[Read more …|Install]]
 
 ### First Steps
 What you should do next.  
-[[First-steps|Read more …]]
+[[Read more …|First-steps]]
 
 ### Website settings
 Make it your own!  
-[[Configuration|Read more …]]
+[[Read more …|Configuration]]
 
 ### Manage Pages
 Master your website structure.  
-[[Sitemap|Read more …]]
+[[Read more …|Sitemap]]
 
 ### Editor
 Start creating fantastic content.  
-[[Editor|Read more …]]
+[[Read more …|Editor]]
 
 ### Media
 Not only for cat content.  
-[[Media|Read more …]]
+[[Read more …|Media]]
 
 ### Plugins
 Enhance your website.  
-[[Plugins|Read more …]]
+[[Read more …|Plugins]]
 
 ### Manage Users
 Create together.  
-[[Users|Read more …]]
+[[Read more …|Users]]
 
 ### Backups
 Be on the safe side.  
-[[Backups|Read more …]]
+[[Read more …|Backups]]
 
 ### Dashboard
 See what your visitors enjoyed most.  
-[[Dashboard|Read more …]]
+[[Read more …|Dashboard]]
