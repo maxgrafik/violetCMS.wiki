@@ -1,41 +1,43 @@
-# Find out all about violetCMS
+# Welcome to your journey!
 
-### Install
-Learn about what is required to run violetCMS.  
-[[Read more …|Install]]
+This guide will take you through every step needed to build, manage, and thrive with your own website using violetCMS.
 
-### First Steps
-What you should do next.  
-[[Read more …|First-steps]]
+### Get your site off the ground
+Learn exactly what you need to set up your site. We’ll guide you through the basic requirements so you can get your website ready in no time.  
+[[Requirements & Installation|Install]]
 
-### Website settings
-Make it your own!  
-[[Read more …|Configuration]]
+### Start your journey
+Now that you’re set up, let’s take the first important steps: Setting your administrator email and password.  
+[[First steps|First-steps]]
 
-### Manage Pages
-Master your website structure.  
-[[Read more …|Sitemap]]
+### Make it your own
+Personalize your site and configure your preferences. This is where you define the “personality” and settings of your website.  
+[[Configuration|Configuration]]
 
-### Editor
-Start creating fantastic content.  
-[[Read more …|Editor]]
+### Master your structure
+Organize your site’s pages. Learn how to build a logical flow for your content so your visitors can find exactly what they’re looking for.  
+[[Sitemap & Page Management|Sitemap]]
 
-### Media
-Not only for cat content.  
-[[Read more …|Media]]
+### Start creating fantastic content
+This is your place for creativity. We’ll show you how to write, style, and format your content without ever having to touch a single line of code.  
+[[Content Editor|Editor]]
 
-### Plugins
-Enhance your website.  
-[[Read more …|Plugins]]
+### Media – not only for cat content
+Manage all your photos, videos, and files in one place. Learn how to upload, organize, and use your media assets efficiently.  
+[[Media Management|Media]]
 
-### Manage Users
-Create together.  
-[[Read more …|Users]]
+### Enhance your website
+Add extra “power-ups” – from extra tools to specialized features, discover how to expand your website’s capabilities instantly.  
+[[Plugins & Extra Features|Plugins]]
 
-### Backups
-Be on the safe side.  
-[[Read more …|Backups]]
+### Create together
+Collaborate with your team or friends. Learn how to let others help you build your site and manage access securely.  
+[[User Management|Users]]
 
-### Dashboard
-See what your visitors enjoyed most.  
-[[Read more …|Dashboard]]
+### Be on the safe side
+Never worry about losing your work again. We’ll show you how to create regular “save points” to keep your progress safe and sound.  
+[[Backups & Security|Backups]]
+
+### See what your visitors enjoy most
+The final reward! See the results of your hard work. Track your traffic, discover your most popular pages, and monitor your site’s activity.  
+[[Dashboard|Dashboard]]
